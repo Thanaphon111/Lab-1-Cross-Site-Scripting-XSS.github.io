@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "text": "นี่คือคอมเมนต์แรก!"
+    },
+    {
+      "id": "2",
+      "name": "Attacker",
+      "text": "<img src=x onerror='alert(\"XSS IMG\")'>"
+    },
+    {
+      "id": "f93e",
+      "name": "Attacker",
+      "text": "11"
+    },
+    {
+      "id": "b0bb",
+      "name": "ห",
+      "text": "1"
+    }
+  ]
+}

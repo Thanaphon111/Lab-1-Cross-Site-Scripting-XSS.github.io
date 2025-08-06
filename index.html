@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>XSS Comment Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💬 แสดงความคิดเห็น</h1>
+
+    <!-- ✅ ต้องใช้ id="comment-list" ตรงกับ JS -->
+    <div id="comment-list">
+      <!-- ตัวอย่างความคิดเห็น -->
+      <p><strong>Alice:</strong> นี่คือคอมเมนต์แรก!</p>
+    </div>
+
+    <hr>
+
+    <h3>📝 โพสต์คอมเมนต์ใหม่</h3>
+
+    <div id="comments-container"></div>
+
+    <!-- ✅ ต้องใช้ id="commentForm" ตรงกับ JS -->
+    <form id="comment-form">
+  <input type="text" id="name-input" placeholder="ชื่อ" required>
+  <textarea id="comment-input" placeholder="ความคิดเห็น" required></textarea>
+  <button type="submit">โพสต์</button>
+</form>
+  </div>
+
+  <!-- ✅ ต้องโหลด JS ที่ตรงกับ version -->
+  <script src="app.secure.js"></script>
+</body>
+</html>
